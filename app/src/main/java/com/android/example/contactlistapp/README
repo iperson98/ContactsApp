@@ -1,0 +1,10 @@
+Contact list with search/filter
+
+-> Add contacts - id, name, phone number, email
+-> Edit contacts
+-> Search contacts
+
+
+Screens
+1.) ContactListScreen
+2.) AddEditScreen
